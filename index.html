@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="./static/css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <div class="header__brand">
+                <img class="header__logo" src="./static/images/shopping-cart.png" alt="Логотип корзины">
+                <h1 class="header__title">Корзина покупок</h1>
+            </div>
+            <div class="header__nav">
+                <ul class="header__menu">
+                    <li><a href="#">Главная</a></li>
+                    <li><a href="#">Магазин</a></li>
+                    <li><a href="#" class="active">Корзина</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="container">
+            <main class="cart">
+                <h2 id="cart-title">Товары в корзине</h2>
+                <div class="cart__items">
+                </div>
+            </main>
+
+            <aside class="cart-summary">
+                <div id="summary-title"></div>
+
+                <div class="cart-summary__container">
+                    <div class="cart-summary__title">
+                        <h3>Итоги заказа</h3>
+                    </div>
+
+                    <div class="cart-summary__row">
+                        <span>Товары <span class="js-product-count">(0)</span>:</span>
+                        <span class="js-subtotal">Не загружено</span>
+                    </div>
+                    <div class="cart-summary__row row__shipping">
+                        <span>Доставка:</span>
+                        <span class="js-shipping">Бесплатно</span>
+                    </div>
+                    <div class="cart-summary__row row__discount">
+                        <span>Скидка:</span>
+                        <span class="js-discount">Скидки нет</span>
+                    </div>
+
+                    <!-- Промокод -->
+                    <div class="cart-summary__promo">
+                        <input type="text" id="promocode" placeholder="Промокод">
+                        <button class="cart-summary__btn-apply js-applyPromo-btn">Применить</button>
+                    </div>
+
+                    <div class="cart-summary__row cart-summary__row--total">
+                        <span>Итого:</span>
+                        <span class="js-total">Не загружено</span>
+                    </div>
+
+                    <button class="cart-summary__btn-checkout js-checkout-btn" type="button">
+                        Перейти к оформлению
+                    </button>
+                </div>
+            </aside>
+
+            <div class="offers-container">
+                <h2>Рекомендованные товары</h2>
+                <div class="offers">
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="./static/js/script.js"></script>
+</body>
+
+</html>
